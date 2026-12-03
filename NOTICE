@@ -1,0 +1,7 @@
+Formalization Viewer
+Copyright 2026 Jeff Hicks
+
+Formalization Viewer is licensed under Apache-2.0.
+The bundled MathJax distribution carries its license in
+src/formalization_viewer/web/vendor/MathJax-LICENSE.txt
+(formalization_viewer/web/vendor/MathJax-LICENSE.txt in the wheel).

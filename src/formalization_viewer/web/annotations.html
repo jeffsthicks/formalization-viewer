@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Snippet Explorer · Autoformalizer</title>
+  <link rel="icon" href="favicon.svg"><link rel="stylesheet" href="style.css">
+  <script src="mathjax-config.js" defer></script><script src="vendor/tex-svg.js" defer></script>
+  <script src="service.js" defer></script><script src="article.js" defer></script><script src="annotations.js" defer></script>
+</head>
+<body>
+<header class="topbar"><a class="brand" href="snippets"><span class="mark">∀</span><span>Snippets</span></a><nav class="service-nav"><a href="snippets" aria-current="page">Snippets</a><a href="library">Library</a><a href="explorer">Explorer</a><a href="activity">Activity</a><button id="article-tools" type="button" aria-controls="reader-panel" aria-expanded="false" hidden>Article tools</button></nav></header>
+<main class="annotated-article"><h1 id="heading">Snippet Explorer</h1><p id="message" class="muted" role="status"></p><div id="content"></div></main>
+<aside id="reader-panel" aria-labelledby="reader-panel-title" hidden>
+  <header><h2 id="reader-panel-title">Article tools</h2><button id="reader-close" type="button" aria-label="Close article tools">Close</button></header>
+  <div class="reader-panel-scroll">
+    <label class="reader-field">Passage<select id="reader-source"></select></label>
+    <label class="reader-field" hidden>Lean declaration<select id="reader-declaration"></select></label>
+    <div id="reader-inspection"></div>
+  </div>
+</aside>
+</body>
+</html>

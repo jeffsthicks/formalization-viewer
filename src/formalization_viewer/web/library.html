@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Lean library · Autoformalizer</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" href="favicon.svg" />
+    <script src="service.js" defer></script>
+    <script src="article.js" defer></script>
+    <script src="board.js" defer></script>
+    <script src="library-explorer.js" defer></script>
+    <script src="library-updates.js" defer></script>
+    <script src="library.js" defer></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="library"><span class="mark">∀</span>Lean library</a>
+      <nav class="service-nav">
+        <a href="snippets">Snippets</a><a href="library">Library</a><a href="explorer">Explorer</a><a href="activity">Activity</a>
+      </nav>
+    </header>
+    <main class="library-reader">
+      <h1 id="title">Library</h1>
+      <p id="status" class="muted" role="status">Loading library…</p>
+      <div id="library-content"></div>
+    </main>
+  </body>
+</html>

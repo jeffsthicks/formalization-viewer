@@ -1,0 +1,39 @@
+.article-written .article-label,
+.article-written .snippet-parent,
+.article-written .source-links {
+  display: none;
+}
+.article-written {padding-block: .55rem;}
+.article-written .source-title {margin: .85em 0 .4em;}
+.article-written .source-title:has(+ .article-passage > .article-prose > .environment-title:first-child) {
+  display: none;
+}
+.article-written .article-prose {line-height: 1.7;}
+.article-written .linked-passage {position: relative; background: none; border: 0;}
+.article-written .linked-passage:has(> .passage-link) {
+  cursor: pointer;
+  text-decoration: underline dotted #9cbbb0;
+  text-underline-offset: .15em;
+}
+.article-written .linked-passage:hover {background: #e6f0e9;}
+.article-written .passage-link {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  z-index: 3;
+  opacity: 0;
+  pointer-events: none;
+  background: white;
+}
+.article-written .passage-link:focus-visible {
+  opacity: 1;
+  pointer-events: auto;
+}
+.article-group.nested-group, .article-group.nested-group .article-group.nested-group {
+  border-left: 0;
+  margin-left: 0;
+}
+.article-row, .embedded-equation {scroll-margin-top: 3.5rem;}
+@media (min-width: 1051px) {
+  .article-lean {max-height: min(calc(100vh - 48px), 24rem);}
+}
